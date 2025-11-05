@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header><h1>Alquiler de tablas</h1></header>
+
+    <section>
+      <h2>Ingrese datos para alquilar</h2>
+      <label for="">DNI Cliente</label>
+      <input type="text" id="dni-cliente" /><br />
+      <label for="">Cantidad de horas de alquiler</label>
+      <input type="text" id="cantidad-horas" /><br />
+      <label for="">ID de la tabla</label>
+      <input type="text" id="idTabla" /><br />
+
+      <button onclick="alquilarTabla()">Alquilar</button><br />
+      <div id="resultado"></div>
+      <br />
+    </section>
+
+    <section>
+      <h2>Ingrese datos para devolver</h2>
+      <label for="">DNI Cliente</label>
+      <input type="text" id="dni-cliente-devolver" /><br />
+
+      <label for="">ID de la tabla</label>
+      <input type="text" id="idTabla-devolver" /><br />
+
+      <button onclick="devolverTabla()">Devolver</button><br />
+      <div id="resultado-devolver"></div>
+      <br />
+    </section>
+
+
+    <section><h2>Cliente con más tiempo en la app</h2>
+    <button onclick="clienteAntiguo()">Mostrar Cliente con más tiempo</button>
+    <div id="cliente-tiempo"></div>
+    </section>
+
+    <script src="DDBB.js"></script>
+    <script src="Tabla.js"></script>
+    <script src="Flexible.js"></script>
+    <script src="Rigida.js"></script>
+    <script src="Standard.js"></script>
+    <script src="Cliente.js"></script>
+    <script src="helpers.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
